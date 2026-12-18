@@ -83,7 +83,11 @@ nav.top .btn{min-height:40px;padding:0 18px;font-size:14px}
 <style>
 #about{padding:clamp(80px,12vw,150px) 0}
 .ab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(18px,3vw,40px);align-items:start}
-.ab h2{grid-column:1/-1;font-size:clamp(40px,7vw,96px);text-transform:uppercase;letter-spacing:-.03em}
+.ab .ah{grid-column:1/-1}
+.tagl{margin:10px 0 0;font-family:var(--disp);font-variation-settings:"wdth" 112;font-weight:800;font-size:clamp(22px,2.6vw,34px);line-height:1.15}
+.tagl em{font-style:normal;color:var(--acc)}
+.facts h3{grid-column:1/-1;font-size:clamp(28px,3.4vw,44px);text-transform:uppercase;letter-spacing:-.02em;padding:26px 0 6px}
+.ab h2{font-size:clamp(40px,7vw,96px);text-transform:uppercase;letter-spacing:-.03em}
 .ab h2 em{font-style:normal;color:var(--acc)}
 .ab .p1{grid-column:1/6;position:relative}
 .ab .p1 img{border-radius:6px;aspect-ratio:3/4;object-fit:cover;width:100%}
@@ -105,7 +109,7 @@ nav.top .btn{min-height:40px;padding:0 18px;font-size:14px}
 @media(max-width:860px){.ab .p1,.ab .story,.ab .p2,.facts{grid-column:1/-1}.ab .p1{max-width:440px}.appr{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
 </style>
 <section id="about"><div class="wrap ab">
-<h2 class="rv">From engines <br>to <em>engagement.</em></h2>
+<div class="ah rv"><h2>About me</h2><p class="tagl">From engines to <em>engagement.</em></p></div>
 <figure class="p1 rv" style="margin:0"><img src="img/me-reading.jpg" alt="Kareem reading a book in an armchair beside a lit bookshelf" loading="lazy"><figcaption>Always reading — ideas usually start on paper.</figcaption></figure>
 <div class="story rv">
 <p class="lead">I'm Kareem, a 27-year-old Egyptian content creator and digital marketer who switched lanes from mechanical engineering to follow a passion for making content.</p>
@@ -113,6 +117,7 @@ nav.top .btn{min-height:40px;padding:0 18px;font-size:14px}
 <p>Then I chose to build something of my own. Today I create Instagram reels, carousels, branded posts and text for brands in hospitality, food, retail and kids' products — with the ambition of becoming one of the most creative content creators across social media.</p>
 </div>
 <div class="facts rv">
+<h3>Education</h3>
 <div><span class="k">Degree</span><b>BSc Mechanical Engineering</b><small>American University of Sharjah · 2017–2023</small></div>
 <div><span class="k">School</span><b>The Westminster School, Dubai</b><small>Graduated with a 95% average</small></div>
 <div><span class="k">Experience</span><b>3 years in automotive</b><small>Before moving into content creation</small></div>
